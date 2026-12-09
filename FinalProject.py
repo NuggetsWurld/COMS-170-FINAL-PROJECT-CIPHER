@@ -19,19 +19,19 @@ strUserInput = input("Gimme word: ")
 
 strEncrypted = ""
 
-for strCharacter in strUserInput:
-    if strCharacter.isupper():
-        strAlphabet.index(strCharacter) #find the postion of the character in the index, then find its corrosponding character in the cipher, and replace it.
-
-        strEncrypted += strCharacter
+for char in strUserInput:
+    if char.isupper():
+        strAlphabet.index(char) #find the postion of the character in the index, then find its corrosponding character in the cipher, and replace it.
         
-    elif strCharacter.islower():
-        strAlphabet.index(strCharacter)
+        strEncrypted += char
+        
+    elif char.islower():
+        strAlphabet.index(char)
 
-        strEncrypted += strCharacter
+        strEncrypted += char
         
     else:
-        strEncrypted += StrCharacter
+        strEncrypted += char
 
 print("Your encrypted message:",strEncrypted)
 
